@@ -24,6 +24,7 @@ import {
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useNavigation }     from '@react-navigation/native';
+import { tapLight, tapMedium, selectionChanged } from '../../utils/haptics';
 
 import { useSettingsStore }  from '../../store/settingsStore';
 import type { Theme, BatchWindow } from '../../store/settingsStore';
@@ -56,16 +57,23 @@ interface ToggleRowProps {
 
 function ToggleRow({ label, sublabel, value, onToggle, last }: ToggleRowProps) {
   return (
-    <View style={[styles.row, !last && styles.rowBorder]}>
+    <View
+      style={[styles.row, !last && styles.rowBorder]}
+      accessible
+      accessibilityLabel={label + (sublabel ? `. ${sublabel}` : '')}
+      accessibilityRole="switch"
+      accessibilityState={{ checked: value }}
+    >
       <View style={styles.rowText}>
         <Text style={styles.rowLabel}>{label}</Text>
         {sublabel ? <Text style={styles.rowSub}>{sublabel}</Text> : null}
       </View>
       <Switch
         value={value}
-        onValueChange={onToggle}
+        onValueChange={() => { tapLight(); onToggle(); }}
         trackColor={{ false: colors.neutral[200], true: colors.primary[400] }}
         thumbColor={value ? colors.primary[600] : colors.neutral[400]}
+        accessibilityLabel={label}
       />
     </View>
   );
@@ -187,7 +195,10 @@ function ThemeSelector({
           key={opt.value}
           style={[styles.themeBtn, value === opt.value && styles.themeBtnActive]}
           activeOpacity={0.75}
-          onPress={() => onChange(opt.value)}
+          onPress={() => { selectionChanged(); onChange(opt.value); }}
+          accessibilityLabel={`${opt.label} theme`}
+          accessibilityRole="radio"
+          accessibilityState={{ selected: value === opt.value }}
         >
           <Text style={styles.themeEmoji}>{opt.emoji}</Text>
           <Text style={[styles.themeLabel, value === opt.value && styles.themeLabelActive]}>
@@ -255,8 +266,11 @@ export default function SettingsScreen() {
       {/* Header */}
       <View style={styles.header}>
         <TouchableOpacity
-          onPress={() => navigation.goBack()}
+          onPress={() => { tapLight(); navigation.goBack(); }}
           hitSlop={{ top: 12, bottom: 12, left: 12, right: 12 }}
+          accessibilityLabel="Go back"
+          accessibilityRole="button"
+          style={{ minHeight: 44, minWidth: 44, justifyContent: 'center' }}
         >
           <Text style={styles.backBtn}>‹ Back</Text>
         </TouchableOpacity>

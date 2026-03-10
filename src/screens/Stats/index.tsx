@@ -22,9 +22,8 @@ import {
   TouchableOpacity,
   ScrollView,
   StyleSheet,
-  useWindowDimensions,
-  ActivityIndicator,
 } from 'react-native';
+import { SkeletonCard, SkeletonText } from '../../components/Skeleton';
 import Animated, {
   useSharedValue,
   useAnimatedStyle,
@@ -187,8 +186,15 @@ function PeriodPanel({ period, animTrigger }: PanelProps) {
 
   if (data.isLoading) {
     return (
-      <View style={panel.loader}>
-        <ActivityIndicator size="large" color={colors.primary[400]} />
+      <View style={panel.skeletonWrap}>
+        {/* Summary card */}
+        <SkeletonCard height={130} />
+        {/* Bar chart */}
+        <SkeletonCard height={200} />
+        {/* Category breakdown */}
+        <SkeletonCard height={160} />
+        {/* Top apps */}
+        <SkeletonCard height={180} />
       </View>
     );
   }
@@ -235,10 +241,9 @@ const panel = StyleSheet.create({
   root: {
     gap: spacing[4],
   },
-  loader: {
-    height:         300,
-    alignItems:     'center',
-    justifyContent: 'center',
+  skeletonWrap: {
+    gap: spacing[4],
+    paddingTop: spacing[2],
   },
   card: {
     backgroundColor: colors.surface,
@@ -355,6 +360,9 @@ export default function StatsScreen() {
                 activeOpacity={0.7}
                 style={styles.tab}
                 onPress={() => handleSelectTab(i)}
+                accessibilityLabel={`${tab.label} statistics`}
+                accessibilityRole="tab"
+                accessibilityState={{ selected: i === activeIndex }}
                 onLayout={(e) => {
                   tabXs.current[i]     = e.nativeEvent.layout.x + spacing[1];
                   tabWidths.current[i] = e.nativeEvent.layout.width - spacing[2];

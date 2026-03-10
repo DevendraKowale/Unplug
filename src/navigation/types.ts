@@ -17,6 +17,11 @@ export type RootStackParamList = {
     trigger:   PromptTrigger;
     promptId?: string;
   };
+  /**
+   * Curated library of offline activities.
+   * blockedAppName is passed when the screen is auto-shown after a gentle block.
+   */
+  OfflineActivities: { blockedAppName?: string } | undefined;
 };
 
 export type OnboardingParamList = {

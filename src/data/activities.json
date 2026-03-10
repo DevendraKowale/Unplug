@@ -1,0 +1,322 @@
+[
+  {
+    "id": "a001",
+    "title": "Write 3 things you're grateful for",
+    "description": "Grab a pen and paper and jot down three specific things that went well today or that you appreciate right now.",
+    "timeRequired": "5min",
+    "category": "mindfulness",
+    "emoji": "🙏"
+  },
+  {
+    "id": "a002",
+    "title": "Take 10 slow, deep breaths",
+    "description": "Sit comfortably, close your eyes, and breathe in for 4 counts, hold for 4, out for 6. Feel your body settle.",
+    "timeRequired": "5min",
+    "category": "mindfulness",
+    "emoji": "🌬️"
+  },
+  {
+    "id": "a003",
+    "title": "Do a 5-minute body scan",
+    "description": "Starting from your toes, slowly notice each part of your body. Release any tension you find. No app required.",
+    "timeRequired": "5min",
+    "category": "mindfulness",
+    "emoji": "🧘"
+  },
+  {
+    "id": "a004",
+    "title": "Make a cup of tea or coffee mindfully",
+    "description": "Put your phone down and give your full attention to the ritual — the smell, the warmth, the sound of the kettle.",
+    "timeRequired": "5min",
+    "category": "mindfulness",
+    "emoji": "☕"
+  },
+  {
+    "id": "a005",
+    "title": "Step outside and notice 5 things",
+    "description": "Look for something blue, something moving, something rough, something alive, and something that makes you smile.",
+    "timeRequired": "5min",
+    "category": "mindfulness",
+    "emoji": "🌿"
+  },
+  {
+    "id": "a006",
+    "title": "Write a letter to your future self",
+    "description": "What do you hope life looks like in one year? What habits do you want to have built? Write it on paper and seal it.",
+    "timeRequired": "15min",
+    "category": "mindfulness",
+    "emoji": "✉️"
+  },
+  {
+    "id": "a007",
+    "title": "Sit in silence for 10 minutes",
+    "description": "No music, no podcast, no phone. Just you and the sounds around you. Notice what thoughts come up.",
+    "timeRequired": "15min",
+    "category": "mindfulness",
+    "emoji": "🌙"
+  },
+  {
+    "id": "a008",
+    "title": "Read a chapter of a physical book",
+    "description": "Pick up a real book — fiction, non-fiction, anything. No notifications, no blue light, just words on a page.",
+    "timeRequired": "30min",
+    "category": "mindfulness",
+    "emoji": "📖"
+  },
+  {
+    "id": "a009",
+    "title": "Sketch something you can see from your window",
+    "description": "Don't worry about skill. Grab any pen and paper and try to capture what's outside — a tree, a rooftop, the sky.",
+    "timeRequired": "15min",
+    "category": "creative",
+    "emoji": "✏️"
+  },
+  {
+    "id": "a010",
+    "title": "Write the opening paragraph of a story",
+    "description": "Start with: 'Nobody expected what happened when...' and just see where your imagination takes you.",
+    "timeRequired": "15min",
+    "category": "creative",
+    "emoji": "📝"
+  },
+  {
+    "id": "a011",
+    "title": "Doodle without a plan",
+    "description": "Open to a blank page and let your pen move wherever it wants. Shapes, patterns, random lines — no rules.",
+    "timeRequired": "5min",
+    "category": "creative",
+    "emoji": "🎨"
+  },
+  {
+    "id": "a012",
+    "title": "Rearrange a corner of your room",
+    "description": "Pick one shelf, one desk corner, or one wall — move things around until it feels fresh and intentional.",
+    "timeRequired": "15min",
+    "category": "creative",
+    "emoji": "🏠"
+  },
+  {
+    "id": "a013",
+    "title": "Write a poem (any length)",
+    "description": "It doesn't need to rhyme. Pick an emotion you felt today and write three to six lines about it honestly.",
+    "timeRequired": "15min",
+    "category": "creative",
+    "emoji": "🖊️"
+  },
+  {
+    "id": "a014",
+    "title": "Cook or bake something from scratch",
+    "description": "Pick a simple recipe you've been meaning to try. Focus entirely on the process — the smells, textures, and tastes.",
+    "timeRequired": "1hr",
+    "category": "creative",
+    "emoji": "🍳"
+  },
+  {
+    "id": "a015",
+    "title": "Start a hand-lettering practice",
+    "description": "Write out a quote you love in your best handwriting. Try different styles — tall letters, curved, bold.",
+    "timeRequired": "15min",
+    "category": "creative",
+    "emoji": "🖌️"
+  },
+  {
+    "id": "a016",
+    "title": "Build something with what you have",
+    "description": "Cardboard, LEGO, rubber bands, paper — grab whatever's around and see what you can make in 30 minutes.",
+    "timeRequired": "30min",
+    "category": "creative",
+    "emoji": "🏗️"
+  },
+  {
+    "id": "a017",
+    "title": "Go for a 20-minute walk",
+    "description": "Leave your earbuds at home. Walk with no destination. Notice your surroundings. Let your mind wander freely.",
+    "timeRequired": "30min",
+    "category": "physical",
+    "emoji": "🚶"
+  },
+  {
+    "id": "a018",
+    "title": "Do 10 minutes of stretching",
+    "description": "Start with your neck, work down to your shoulders, back, hips, and legs. Hold each stretch for a slow count of 10.",
+    "timeRequired": "15min",
+    "category": "physical",
+    "emoji": "🧘"
+  },
+  {
+    "id": "a019",
+    "title": "Do 20 push-ups, squats, or jumping jacks",
+    "description": "A quick burst of movement changes your brain chemistry. Mix and match — 20 of each takes under 5 minutes.",
+    "timeRequired": "5min",
+    "category": "physical",
+    "emoji": "💪"
+  },
+  {
+    "id": "a020",
+    "title": "Go for a bike ride",
+    "description": "Explore somewhere you haven't cycled before, or just do your favourite route. Feel the air and the movement.",
+    "timeRequired": "1hr",
+    "category": "physical",
+    "emoji": "🚲"
+  },
+  {
+    "id": "a021",
+    "title": "Tidy one drawer or cupboard",
+    "description": "Pick the messiest one. Empty it, wipe it down, and only put back what you actually need. Takes less time than you think.",
+    "timeRequired": "15min",
+    "category": "physical",
+    "emoji": "🗂️"
+  },
+  {
+    "id": "a022",
+    "title": "Dance to three songs",
+    "description": "Queue up three songs you love, turn the volume up, and move however you want. No one's watching.",
+    "timeRequired": "15min",
+    "category": "physical",
+    "emoji": "💃"
+  },
+  {
+    "id": "a023",
+    "title": "Spend an hour in nature",
+    "description": "Park, forest, beach, canal path — somewhere with trees, water, or open sky. Walk slowly and breathe deeply.",
+    "timeRequired": "1hr",
+    "category": "physical",
+    "emoji": "🌲"
+  },
+  {
+    "id": "a024",
+    "title": "Do a cold face splash",
+    "description": "Lean over the sink and splash cold water on your face three times. Simple, grounding, and surprisingly refreshing.",
+    "timeRequired": "5min",
+    "category": "physical",
+    "emoji": "💧"
+  },
+  {
+    "id": "a025",
+    "title": "Call a friend you haven't spoken to in a while",
+    "description": "Not a text — an actual phone or video call. Ask them one question: 'What's something you've been thinking about lately?'",
+    "timeRequired": "30min",
+    "category": "social",
+    "emoji": "📞"
+  },
+  {
+    "id": "a026",
+    "title": "Write a handwritten note to someone",
+    "description": "Grab a card or piece of paper. Tell someone what you appreciate about them. Mail it or leave it for them to find.",
+    "timeRequired": "15min",
+    "category": "social",
+    "emoji": "💌"
+  },
+  {
+    "id": "a027",
+    "title": "Play a board game or card game with someone",
+    "description": "Dig out a game from the shelf, or grab a deck of cards. The point is laughter and undivided attention.",
+    "timeRequired": "1hr",
+    "category": "social",
+    "emoji": "🎲"
+  },
+  {
+    "id": "a028",
+    "title": "Have a meal with no devices at the table",
+    "description": "If you're with others, phones go face-down in another room. If you're alone, eat slowly and taste what you're eating.",
+    "timeRequired": "30min",
+    "category": "social",
+    "emoji": "🍽️"
+  },
+  {
+    "id": "a029",
+    "title": "Plan a get-together with friends",
+    "description": "Grab a pen and actually plan it — pick a date, write down who to invite, and send one real message or call.",
+    "timeRequired": "15min",
+    "category": "social",
+    "emoji": "🗓️"
+  },
+  {
+    "id": "a030",
+    "title": "Ask someone an unexpected question",
+    "description": "Try: 'What's something you've changed your mind about recently?' or 'What would you do with a free afternoon?'",
+    "timeRequired": "5min",
+    "category": "social",
+    "emoji": "💬"
+  },
+  {
+    "id": "a031",
+    "title": "Do a random act of kindness",
+    "description": "Leave a kind note for a neighbour, pay for someone's coffee, or message someone to say you're thinking of them.",
+    "timeRequired": "5min",
+    "category": "social",
+    "emoji": "🤝"
+  },
+  {
+    "id": "a032",
+    "title": "Spend an afternoon exploring somewhere new",
+    "description": "Walk to a neighbourhood, market, or park you've never been to. Say yes to whatever looks interesting.",
+    "timeRequired": "2hr+",
+    "category": "social",
+    "emoji": "🗺️"
+  },
+  {
+    "id": "a033",
+    "title": "Learn 5 facts about something you're curious about",
+    "description": "Use a physical book, encyclopedia, or just sit and think — what's one topic you've always wanted to understand better?",
+    "timeRequired": "15min",
+    "category": "learning",
+    "emoji": "🔍"
+  },
+  {
+    "id": "a034",
+    "title": "Practice a skill for 25 minutes",
+    "description": "Guitar, drawing, a language, chess, origami — anything with a learning curve. Show up for one focused session.",
+    "timeRequired": "30min",
+    "category": "learning",
+    "emoji": "🎯"
+  },
+  {
+    "id": "a035",
+    "title": "Read one long-form article or essay",
+    "description": "Print it out if possible. No tabs, no notifications. Read every word, and maybe take one note when you're done.",
+    "timeRequired": "30min",
+    "category": "learning",
+    "emoji": "📰"
+  },
+  {
+    "id": "a036",
+    "title": "Learn to fold an origami figure",
+    "description": "Pick a simple design — a crane, a frog, a box. Find instructions in a book. The focus required is meditative.",
+    "timeRequired": "15min",
+    "category": "learning",
+    "emoji": "🦢"
+  },
+  {
+    "id": "a037",
+    "title": "Watch the sky for 10 minutes",
+    "description": "Lie down or find a bench outside. Watch clouds move, birds fly, or stars appear. Think about nothing in particular.",
+    "timeRequired": "15min",
+    "category": "mindfulness",
+    "emoji": "☁️"
+  },
+  {
+    "id": "a038",
+    "title": "Plan your ideal offline week",
+    "description": "On paper, sketch out what a week with much less screen time would look like. What would you add? What would you drop?",
+    "timeRequired": "30min",
+    "category": "learning",
+    "emoji": "🗒️"
+  },
+  {
+    "id": "a039",
+    "title": "Teach yourself something from a physical book",
+    "description": "A recipe, a knot, a basic chord, a drawing technique — pick something hands-on and follow the instructions step by step.",
+    "timeRequired": "1hr",
+    "category": "learning",
+    "emoji": "📚"
+  },
+  {
+    "id": "a040",
+    "title": "Work on a puzzle or brain teaser",
+    "description": "A jigsaw, crossword, sudoku, or wooden puzzle. Frustration is part of it. Keep going — the satisfaction is worth it.",
+    "timeRequired": "1hr",
+    "category": "learning",
+    "emoji": "🧩"
+  }
+]
