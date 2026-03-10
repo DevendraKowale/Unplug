@@ -1,0 +1,110 @@
+// This is your Prisma schema file.
+// Run `prisma migrate dev` to apply changes to the database.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+//  Users
+// ─────────────────────────────────────────────────────────────────────────────
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  passwordHash String
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  goals             UserGoals?
+  userChallenges    UserChallenge[]
+  analyticsSessions AnalyticsSession[]
+
+  @@map("users")
+}
+
+model UserGoals {
+  id                 String   @id @default(cuid())
+  userId             String   @unique
+  user               User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  dailyTargetMinutes Int      @default(120)
+  weeklyTargetDays   Int      @default(5)
+  updatedAt          DateTime @updatedAt
+
+  @@map("user_goals")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+//  Challenges
+// ─────────────────────────────────────────────────────────────────────────────
+
+model Challenge {
+  id           String   @id @default(cuid())
+  /// Stable slug used for deduplication during sync, e.g. 'no_social_mornings'
+  templateId   String   @unique
+  title        String
+  description  String
+  /// 'easy' | 'medium' | 'hard'
+  difficulty   String
+  durationDays Int
+  tags         String[]
+  /// JSON array of { id: string, name: string, packageName?: string }
+  appTargets   Json     @default("[]")
+  isLibrary    Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  userChallenges UserChallenge[]
+
+  @@map("challenges")
+}
+
+model UserChallenge {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// Nullable — custom challenges have no library entry
+  challengeId String?
+  challenge   Challenge? @relation(fields: [challengeId], references: [id])
+  /// templateId from the mobile app  ('{templateId}_{timestamp}' or plain slug)
+  templateId  String
+  customTitle String?
+  /// 'active' | 'completed' | 'abandoned'
+  status      String    @default("active")
+  /// JSON array of ISO date strings representing completed check-in days
+  checkIns    Json      @default("[]")
+  startedAt   DateTime
+  completedAt DateTime?
+  syncedAt    DateTime  @default(now()) @updatedAt
+
+  /// A user can only have one record per templateId
+  @@unique([userId, templateId])
+  @@map("user_challenges")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+//  Analytics  (anonymized — no PII beyond hashed userId)
+// ─────────────────────────────────────────────────────────────────────────────
+
+model AnalyticsSession {
+  id String @id @default(cuid())
+
+  /// Foreign key stored server-side only — never returned by the API.
+  /// All analytics responses expose a hashed identifier instead.
+  userId          String
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  durationSeconds Int
+  /// 'gentle' | 'hard' | 'custom'
+  mode            String
+  appCount        Int
+  /// Client-reported timestamp of when the session occurred
+  recordedAt      DateTime
+  createdAt       DateTime @default(now())
+
+  @@map("analytics_sessions")
+}

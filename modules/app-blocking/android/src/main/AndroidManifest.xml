@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  This manifest is merged into the host app's AndroidManifest.xml by the
+  Gradle manifest merger during `expo prebuild` / `expo run:android`.
+
+  The AccessibilityService declaration MUST live here (or in the host manifest)
+  for Android to recognise the service.  The system binds to it via the
+  BIND_ACCESSIBILITY_SERVICE permission – this cannot be requested at runtime.
+  The user must grant it manually via:
+    Settings → Accessibility → Installed services → UnPlug → Enable
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <service
+            android:name=".UnPlugAccessibilityService"
+            android:label="@string/accessibility_service_label"
+            android:description="@string/accessibility_service_description"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+
+            <!--
+              Points to the XML configuration that tells Android which events
+              this service wants to receive.  Defined in:
+                android/src/main/res/xml/accessibility_service_config.xml
+            -->
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+    </application>
+
+</manifest>

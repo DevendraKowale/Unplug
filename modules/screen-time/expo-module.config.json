@@ -1,0 +1,9 @@
+{
+  "platforms": ["ios", "android"],
+  "android": {
+    "modules": ["expo.modules.screentime.ScreenTimeModule"]
+  },
+  "ios": {
+    "modules": ["ScreenTimeModule"]
+  }
+}

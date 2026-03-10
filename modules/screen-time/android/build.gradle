@@ -1,0 +1,16 @@
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+apply plugin: 'expo-modules-core-plugin'
+
+androidExtension {
+    compileSdkVersion 35
+    defaultConfig {
+        minSdkVersion 24      // UsageStatsManager queryAndAggregateUsageStats – API 21+
+        targetSdkVersion 35
+    }
+}
+
+dependencies {
+    implementation project(':expo-modules-core')
+    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk8:${kotlinVersion}"
+}

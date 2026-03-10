@@ -1,0 +1,9 @@
+{
+  "name": "app-blocking",
+  "version": "1.0.0",
+  "description": "Local Expo native module – AccessibilityService-based app blocker for UnPlug.",
+  "main": "index.ts",
+  "peerDependencies": {
+    "expo-modules-core": "*"
+  }
+}

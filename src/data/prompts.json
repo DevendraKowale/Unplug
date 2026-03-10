@@ -1,0 +1,195 @@
+{
+  "reflection": [
+    { "id": "r01", "category": "reflection", "text": "What are you hoping to find right now?", "contextNote": "Take a breath before you override this block." },
+    { "id": "r02", "category": "reflection", "text": "Is there something you're avoiding by reaching for your phone?", "contextNote": "Pause and notice what's underneath this impulse." },
+    { "id": "r03", "category": "reflection", "text": "How would you feel in 30 minutes if you opened this app?", "contextNote": "Imagine both choices and how they land in your body." },
+    { "id": "r04", "category": "reflection", "text": "What's driving you to open this right now?", "contextNote": "Curiosity, not judgment." },
+    { "id": "r05", "category": "reflection", "text": "Who in your life deserves your full attention right now?", "contextNote": "Consider where your energy is most needed." },
+    { "id": "r06", "category": "reflection", "text": "What were you doing before you picked up your phone?", "contextNote": "Return to that thread, if it matters." },
+    { "id": "r07", "category": "reflection", "text": "What would your future self think of this moment?", "contextNote": "Give them a gift of a better choice." },
+    { "id": "r08", "category": "reflection", "text": "Are you bored, anxious, or genuinely in need of something?", "contextNote": "Name the feeling. It loses power when named." },
+    { "id": "r09", "category": "reflection", "text": "What would feel more nourishing than scrolling right now?", "contextNote": "You already know the answer." },
+    { "id": "r10", "category": "reflection", "text": "What's one thing you haven't given attention to today?", "contextNote": "A person, a task, or yourself." },
+    { "id": "r11", "category": "reflection", "text": "Is this habit serving you or numbing you?", "contextNote": "Both are valid answers. Just be honest." },
+    { "id": "r12", "category": "reflection", "text": "What story are you telling yourself about needing to check this?", "contextNote": "Stories can be questioned." },
+    { "id": "r13", "category": "reflection", "text": "When did you last go 30 minutes without looking at a screen?", "contextNote": "You've done it before. You can do it now." },
+    { "id": "r14", "category": "reflection", "text": "What are you afraid of missing?", "contextNote": "Most of it will still be there in an hour." },
+    { "id": "r15", "category": "reflection", "text": "If a close friend could see your screen-time today, how would you feel?", "contextNote": "No shame — just awareness." },
+    { "id": "r16", "category": "reflection", "text": "What are three things you're genuinely grateful for right now?", "contextNote": "Not to bypass the feeling — but to widen the lens." },
+    { "id": "r17", "category": "reflection", "text": "What does your body need in this moment?", "contextNote": "Water, movement, rest, contact?" },
+    { "id": "r18", "category": "reflection", "text": "Is there a feeling you're trying to escape right now?", "contextNote": "Feelings pass faster when we let them move through." },
+    { "id": "r19", "category": "reflection", "text": "What's the kindest thing you could do for yourself right now?", "contextNote": "Sometimes that's rest. Sometimes it's action." },
+    { "id": "r20", "category": "reflection", "text": "How are you really feeling, beneath the surface?", "contextNote": "You don't have to perform 'fine' here." },
+    { "id": "r21", "category": "reflection", "text": "What would it mean to be fully present right now?", "contextNote": "Not perfectly present. Just a little more here." },
+    { "id": "r22", "category": "reflection", "text": "What's one thing you've been putting off that matters more than this?", "contextNote": "Not guilt — just a gentle redirection." },
+    { "id": "r23", "category": "reflection", "text": "Are you reaching for connection or distraction right now?", "contextNote": "Both are human. Which one do you actually need?" },
+    { "id": "r24", "category": "reflection", "text": "What was the last thing you noticed without a screen?", "contextNote": "Look up. What do you see?" },
+    { "id": "r25", "category": "reflection", "text": "What would you tell a friend if they felt this same urge?", "contextNote": "Now say that to yourself." },
+    { "id": "r26", "category": "reflection", "text": "How does your phone use affect the people around you?", "contextNote": "Not a judgment. A question worth holding." },
+    { "id": "r27", "category": "reflection", "text": "What small thing in your immediate environment could you appreciate?", "contextNote": "Look. Listen. Touch something real." },
+    { "id": "r28", "category": "reflection", "text": "Is this impulse coming from a place of peace or unease?", "contextNote": "You can feel the difference if you slow down." },
+    { "id": "r29", "category": "reflection", "text": "What are you truly longing for in this moment?", "contextNote": "The phone is rarely the answer to that longing." },
+    { "id": "r30", "category": "reflection", "text": "What would change if you waited just five more minutes?", "contextNote": "Sometimes nothing. Sometimes everything." }
+  ],
+
+  "intention": [
+    { "id": "i01", "category": "intention", "text": "What could you do with the next 10 minutes offline?", "contextNote": "Set a small intention for the time you're reclaiming." },
+    { "id": "i02", "category": "intention", "text": "Name one person you could reach out to in person or by call today.", "contextNote": "Real connection over digital proximity." },
+    { "id": "i03", "category": "intention", "text": "What creative thing have you been putting off?", "contextNote": "Even 10 minutes of it counts." },
+    { "id": "i04", "category": "intention", "text": "Choose one small act of kindness you could do before your next screen-time.", "contextNote": "For someone else — or yourself." },
+    { "id": "i05", "category": "intention", "text": "What would make today meaningful, independent of your phone?", "contextNote": "Carry that intention into the next hour." },
+    { "id": "i06", "category": "intention", "text": "Name something in nature — nearby — you could observe for five minutes.", "contextNote": "Sky, plants, water, light. It's all there." },
+    { "id": "i07", "category": "intention", "text": "What movement does your body want right now?", "contextNote": "A walk, a stretch, a dance. Pick one." },
+    { "id": "i08", "category": "intention", "text": "What's one thing you're genuinely curious about that doesn't involve a screen?", "contextNote": "Follow that curiosity somewhere." },
+    { "id": "i09", "category": "intention", "text": "What's a small goal you could accomplish before you next use your phone?", "contextNote": "Make it concrete. Make it achievable." },
+    { "id": "i10", "category": "intention", "text": "Who deserves a real, unhurried conversation with you this week?", "contextNote": "Start planning it now." }
+  ],
+
+  "breathing": [
+    {
+      "id": "b01", "category": "breathing",
+      "name": "4-7-8 Breathing",
+      "text": "This technique activates your parasympathetic nervous system and is one of the fastest ways to reduce anxiety.",
+      "phases": [
+        { "label": "Inhale",  "duration": 4, "instruction": "Breathe in slowly through your nose" },
+        { "label": "Hold",    "duration": 7, "instruction": "Hold gently — no tension" },
+        { "label": "Exhale",  "duration": 8, "instruction": "Release fully through your mouth" }
+      ],
+      "cycles": 4
+    },
+    {
+      "id": "b02", "category": "breathing",
+      "name": "Box Breathing",
+      "text": "Used by Navy SEALs to stay calm under pressure. Four equal sides, like drawing a square with your breath.",
+      "phases": [
+        { "label": "Inhale",  "duration": 4, "instruction": "Breathe in steadily through your nose" },
+        { "label": "Hold",    "duration": 4, "instruction": "Hold at the top" },
+        { "label": "Exhale",  "duration": 4, "instruction": "Breathe out slowly and completely" },
+        { "label": "Hold",    "duration": 4, "instruction": "Rest at the bottom" }
+      ],
+      "cycles": 4
+    },
+    {
+      "id": "b03", "category": "breathing",
+      "name": "Coherent Breathing",
+      "text": "Five seconds in, five seconds out. This rhythm maximises heart rate variability and creates a deep sense of calm.",
+      "phases": [
+        { "label": "Inhale",  "duration": 5, "instruction": "Breathe in through your nose, filling your belly" },
+        { "label": "Exhale",  "duration": 5, "instruction": "Let the breath go completely" }
+      ],
+      "cycles": 6
+    },
+    {
+      "id": "b04", "category": "breathing",
+      "name": "Extended Exhale",
+      "text": "Lengthening your exhale stimulates the vagus nerve. The longer the out-breath, the calmer you become.",
+      "phases": [
+        { "label": "Inhale",  "duration": 4, "instruction": "Breathe in through your nose" },
+        { "label": "Exhale",  "duration": 8, "instruction": "Exhale slowly, twice as long as the inhale" }
+      ],
+      "cycles": 5
+    },
+    {
+      "id": "b05", "category": "breathing",
+      "name": "Quick Calm",
+      "text": "A short 2-1-4 pattern for moments when you only have a minute. Simple and immediately effective.",
+      "phases": [
+        { "label": "Inhale",  "duration": 2, "instruction": "Short, clear inhale through the nose" },
+        { "label": "Hold",    "duration": 1, "instruction": "Brief hold" },
+        { "label": "Exhale",  "duration": 4, "instruction": "Long, smooth exhale through the mouth" }
+      ],
+      "cycles": 5
+    },
+    {
+      "id": "b06", "category": "breathing",
+      "name": "Three-Part Breath",
+      "text": "Breathe in three equal parts — belly, chest, collar — then release in one smooth wave. A foundation of yoga practice.",
+      "phases": [
+        { "label": "Inhale",  "duration": 5, "instruction": "Fill your belly, ribs, then chest in sequence" },
+        { "label": "Hold",    "duration": 2, "instruction": "Feel fully expanded" },
+        { "label": "Exhale",  "duration": 5, "instruction": "Release chest, ribs, belly in sequence" }
+      ],
+      "cycles": 4
+    },
+    {
+      "id": "b07", "category": "breathing",
+      "name": "Ocean Breath",
+      "text": "Continuous, wave-like breathing with no pause between inhale and exhale. Let the breath flow like tides.",
+      "phases": [
+        { "label": "Inhale",  "duration": 4, "instruction": "Breathe in like a wave rolling in" },
+        { "label": "Exhale",  "duration": 6, "instruction": "Let the wave roll back out" }
+      ],
+      "cycles": 6
+    },
+    {
+      "id": "b08", "category": "breathing",
+      "name": "Deep Count Breath",
+      "text": "Count your breath to anchor attention. Longer counts build focus and slow the stress response significantly.",
+      "phases": [
+        { "label": "Inhale",  "duration": 6, "instruction": "Count slowly to 6 as you breathe in" },
+        { "label": "Hold",    "duration": 2, "instruction": "Rest at the top" },
+        { "label": "Exhale",  "duration": 8, "instruction": "Count slowly to 8 as you breathe out" }
+      ],
+      "cycles": 4
+    },
+    {
+      "id": "b09", "category": "breathing",
+      "name": "Energising Breath",
+      "text": "A slightly longer inhale energises, then a long exhale grounds. Good for focus before a task.",
+      "phases": [
+        { "label": "Inhale",  "duration": 4, "instruction": "Breathe in with purpose" },
+        { "label": "Hold",    "duration": 2, "instruction": "Feel the energy build" },
+        { "label": "Exhale",  "duration": 6, "instruction": "Release slowly and settle" }
+      ],
+      "cycles": 5
+    },
+    {
+      "id": "b10", "category": "breathing",
+      "name": "Belly Breath",
+      "text": "The most natural breath, forgotten by most adults. Let your belly rise first. This is how infants breathe.",
+      "phases": [
+        { "label": "Inhale",  "duration": 4, "instruction": "Let your belly rise as you breathe in — not your chest" },
+        { "label": "Hold",    "duration": 4, "instruction": "Feel the fullness in your lower belly" },
+        { "label": "Exhale",  "duration": 4, "instruction": "Let the belly soften and fall" }
+      ],
+      "cycles": 5
+    }
+  ],
+
+  "grounding": [
+    {
+      "id": "g01", "category": "grounding",
+      "name": "5-4-3-2-1",
+      "text": "This sensory awareness exercise gently pulls you out of your thoughts and into the present moment.",
+      "steps": [
+        { "count": 5, "sense": "see",   "emoji": "👁️", "prompt": "Name 5 things you can see",   "hint": "Look slowly around you. Notice colours, shapes, details you usually skip." },
+        { "count": 4, "sense": "touch", "emoji": "🤚", "prompt": "Name 4 things you can feel",  "hint": "Your feet on the floor, the air on your skin, the weight of your body." },
+        { "count": 3, "sense": "hear",  "emoji": "👂", "prompt": "Name 3 things you can hear",  "hint": "Listen beyond the obvious. What's underneath the foreground noise?" },
+        { "count": 2, "sense": "smell", "emoji": "👃", "prompt": "Name 2 things you can smell",  "hint": "Breathe slowly. Even subtle scents count — air, paper, yourself." },
+        { "count": 1, "sense": "taste", "emoji": "👅", "prompt": "Name 1 thing you can taste",   "hint": "Your last drink, a meal, or simply the taste of your own mouth right now." }
+      ]
+    },
+    {
+      "id": "g02", "category": "grounding",
+      "name": "Quick 3-2-1",
+      "text": "A shorter version for moments when you need grounding but don't have much time.",
+      "steps": [
+        { "count": 3, "sense": "see",   "emoji": "👁️", "prompt": "Name 3 things you can see",   "hint": "Close and far. Different colours. Familiar and unfamiliar." },
+        { "count": 2, "sense": "touch", "emoji": "🤚", "prompt": "Name 2 things you can feel",  "hint": "Your hands, your seat, the texture under your fingertips." },
+        { "count": 1, "sense": "hear",  "emoji": "👂", "prompt": "Name 1 sound you can hear",    "hint": "Close your eyes briefly. What's there?" }
+      ]
+    },
+    {
+      "id": "g03", "category": "grounding",
+      "name": "Nature 5-4-3-2-1",
+      "text": "The same grounding exercise but framed through your connection to the natural world around you.",
+      "steps": [
+        { "count": 5, "sense": "see",   "emoji": "🌿", "prompt": "Name 5 natural things you can see",   "hint": "Light, shadow, a plant, sky, clouds, wood grain — nature is everywhere." },
+        { "count": 4, "sense": "touch", "emoji": "🌍", "prompt": "Name 4 textures you can feel",         "hint": "The grain of a surface, warmth of the sun, coolness of air." },
+        { "count": 3, "sense": "hear",  "emoji": "🍃", "prompt": "Name 3 sounds from the world",         "hint": "Wind, birds, rain, traffic — anything outside your own thoughts." },
+        { "count": 2, "sense": "smell", "emoji": "🌸", "prompt": "Name 2 scents in the air",             "hint": "Open a window if you can. Even city air has layers." },
+        { "count": 1, "sense": "ground","emoji": "🌱", "prompt": "Feel your connection to the ground",    "hint": "You are here, on the earth, right now. That's real." }
+      ]
+    }
+  ]
+}

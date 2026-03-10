@@ -1,0 +1,9 @@
+{
+  "name": "screen-time",
+  "version": "1.0.0",
+  "description": "Local Expo native module – wraps Android UsageStatsManager and provides an iOS mock for per-app screen-time data.",
+  "main": "index.ts",
+  "peerDependencies": {
+    "expo-modules-core": "*"
+  }
+}
